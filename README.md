@@ -4,8 +4,10 @@ Packages for [Blood](https://github.com/anomalyco/blood), one package per folder
 0.0.19.
 
 ```sh
-blood pkg add github:Allianaab2m/kekkijyutsu@<commit or tag> --path bpretty
+blood pkg add github:Allianaab2m/kekkijyutsu@v0.1.0 --path bpretty
 ```
+
+A package that touches the file system asks for it: add `binsta` with `--caps Fs`.
 
 Every name starts with `b` so that it reads as a Blood library. A package whose point is to behave
 exactly like a Rust crate keeps that crate's name; a general building block is named after what it
