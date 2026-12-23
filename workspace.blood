@@ -1,0 +1,5 @@
+/// Blood packages, one folder per package.
+Workspace {
+    members: ["snapshot"]
+    toolchain: "0.0.19"
+}
