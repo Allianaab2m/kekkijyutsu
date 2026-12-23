@@ -8,6 +8,11 @@ blood pkg add github:Allianaab2m/kekkijyutsu@TAG --path snapshot
 
 | パッケージ | 中身 |
 |---|---|
-| `snapshot` | insta の `.snap` を読んで比べる snapshot テスト |
+| `snapshot` | insta の `.snap` を読んで比べる snapshot テスト，fixture の場所探し |
+| `unify` | 値つき union-find．snapshot と rollback つき（Rust の `ena` 相当） |
+| `line_index` | バイトオフセットと行・列の変換．UTF-16／UTF-32 の列にも対応（`line-index` 相当） |
+| `unicode_width` | 端末での表示幅（`unicode-width` 0.2.2，Unicode 17 と同じ答え） |
+| `pretty` | Wadler 系の pretty printer．`pretty` 0.12 と同じレイアウトを選ぶ |
+| `diag` | ソースつき診断の描画．色なしの `ariadne` 0.6 と同じ文字列を出す |
 
 Emela の Blood 移植（emela-lang/emela の `experimental/bloody-emela` ブランチの `bloody/pkg/`）で育てたものを `git subtree split` で取り込んでいる．パッケージ本体はそちらで直してから取り込む．このリポジトリで直接直すのはルートのファイル（この README，`workspace.blood`）だけ．
