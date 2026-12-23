@@ -14,6 +14,7 @@ blood pkg add github:Allianaab2m/kekkijyutsu@TAG --path snapshot
 | `unify` | 値つき union-find．snapshot と rollback つき（Rust の `ena` 相当） |
 | `line_index` | バイトオフセットと行・列の変換．UTF-16／UTF-32 の列にも対応（`line-index` 相当） |
 | `unicode_width` | 端末での表示幅（`unicode-width` 0.2.2，Unicode 17 と同じ答え） |
+| `lsp` | Language Server Protocol の型，`Content-Length` の framing，サーバーのループ（`lsp-types` と `lsp-server` と同じ wire format） |
 | `pretty` | Wadler 系の pretty printer．`pretty` 0.12 と同じレイアウトを選ぶ |
 | `diag` | ソースつき診断の描画．色なしの `ariadne` 0.6 と同じ文字列を出す |
 | `wasm` | WebAssembly のエンコーダー，リーダー，検証器（`wasm-encoder` とバイト単位で同じ出力，`wasmparser` と同じエラー） |
