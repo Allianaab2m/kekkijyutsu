@@ -1,7 +1,7 @@
 # kekkijyutsu
 
-Packages for [Blood](https://github.com/anomalyco/blood), one package per folder. They target Blood
-0.0.19.
+Packages for [Blood](https://github.com/anomalyco/blood), one package per folder. The `main` branch
+targets Blood 0.0.21; the tag `v0.1.0` targets Blood 0.0.19.
 
 ```sh
 blood pkg add github:Allianaab2m/kekkijyutsu@v0.1.0 --path bpretty
