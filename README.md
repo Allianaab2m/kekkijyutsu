@@ -35,3 +35,12 @@ The packages grew out of a port of the [Emela](https://github.com/emela-lang/eme
 Blood (`bloody/pkg/` on the branch `experimental/bloody-emela`) and are brought here with
 `git subtree split`. Changes to a package are made there first; this repository edits only its
 root files (this README and `workspace.blood`).
+
+## License
+
+Licensed under either of the MIT license ([LICENSE-MIT](LICENSE-MIT)) or the Apache License 2.0
+([LICENSE-APACHE](LICENSE-APACHE)), at your option.
+
+Most packages here are ports of Rust crates. Each package folder carries its own `LICENSE-MIT`,
+`LICENSE-APACHE` and `NOTICE.md`; `NOTICE.md` names what the package ports and holds the
+upstream license text. A package is fetched as its folder alone, so its notices travel with it.
