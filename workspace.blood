@@ -1,5 +1,5 @@
 /// Blood packages, one folder per package.
 Workspace {
-    members: ["bariadne", "bcmark", "bcst", "bdebug_fmt", "bfxhash", "binsta", "bline_index", "blsp", "bpretty", "bunicode_width", "bunify", "bwasm"]
+    members: ["bariadne", "bcmark", "bcst", "bdebug_fmt", "bfxhash", "binsta", "bline_index", "blsp", "bpretty", "bunicode_width", "bunify", "bwasm", "bwit_component", "bwit_parser"]
     toolchain: "0.0.19"
 }
